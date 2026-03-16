@@ -1,0 +1,8 @@
+{
+  "name": "randominsect",
+  "version": "1.0.0",
+  "description": "A random insect generator website with curated insect images and descriptions",
+  "scripts": {
+    "start": "npx serve"
+  }
+}
